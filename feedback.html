@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCB Fan Feedback</title>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px red; }
+            50% { box-shadow: 0 0 20px orange; }
+            100% { box-shadow: 0 0 5px red; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        body {
+            background: linear-gradient(45deg, #d70000, #1c1c1c);
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .header {
+            background-color: #d70000;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(255, 0, 0, 0.5);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .container {
+            width: 50%;
+            margin: auto;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+            box-shadow: 0 8px 20px rgba(255, 0, 0, 0.3);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        img {
+            width: 100px;
+            margin-bottom: 15px;
+            animation: bounce 2s infinite;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            outline: none;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            transition: 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            background-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 10px red;
+            transform: scale(1.05);
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .button {
+            background: linear-gradient(90deg, #ff0000, #ff6600);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+            animation: glow 2s infinite;
+        }
+
+        .button:hover {
+            background: linear-gradient(90deg, #ff6600, #ff0000);
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="header">🔥 Web Page Feedback 🔥</div>
+
+    <div class="container">
+        <img src="IMG_6414.PNG" alt="RCB Logo">
+        <h2>We Want to Hear From You! 🏏</h2>
+        <p>Let us know your thoughts about RCB and help us improve the fan experience!</p>
+        <form action="submit_feedback.php" method="post">
+            <input type="text" name="name" placeholder="Your Name" required><br>
+            <input type="email" name="email" placeholder="Your Email" required><br>
+            <textarea name="message" placeholder="Your Feedback" rows="5" required></textarea><br>
+            <button type="submit" class="button">Submit Feedback</button>
+     </form>
+    </div>
+
+    
+
+</body>
+</html>

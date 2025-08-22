@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCB IPL Team</title>
+    
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: white;
+            text-align: center;
+        }
+        h1 {
+            background-color: #D71920;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* Slideshow Container */
+        
+        .slideshow-container {
+            position:relative;
+            max-width:90%;
+            width: 100%;
+            margin: auto;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        /* Slideshow Images */
+        .slide {
+            width: 100%;   
+            padding-right: 200px;
+        
+        }
+
+        /* Navigation Dots */
+        .dots {
+            text-align: center;
+            padding: 10px;
+        }
+
+        .dot {
+            height: 12px;
+            width: 12px;
+            margin: 5px;
+            background-color: gray;
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .active {
+            background-color: white;
+        }
+
+        /* RCB Team Section */
+        .team-info {
+            padding: 20px;
+            background-color: #222;
+            border-radius: 10px;
+            margin: 20px;
+        }
+        .logo {
+            width: 10px;
+            height:auto;
+            margin: right 15px;
+        }
+        .champion-banner {
+            background: linear-gradient(90deg, #D71920, #ffcc00, #D71920);
+            color: black;
+            font-weight: bold;
+            font-size: 20px;
+            padding: 12px;
+            border-radius: 10px;
+            margin: 15px auto;
+            max-width: 600px;
+            box-shadow: 0 0 10px gold;
+            animation: pulse 2s infinite;
+        }
+
+        .champion-banner span {
+           font-size: 14px;
+           color: #111;
+        } 
+
+        #fireworks-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 999;
+        }
+
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 10px gold; }
+  50% { box-shadow: 0 0 20px white; }
+  100% { box-shadow: 0 0 10px gold; }
+}
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        
+        <h1><img src="IMG_6414.PNG" width="50px"> Royal Challengers Bangalore (RCB)</h1>
+        
+    </div>
+
+    <!-- Slideshow Container -->
+    <div class="slideshow-wrapper">
+        <img class="slide" src="img1.jpg" alt="RCB Image 1"style="display:none;">
+        <img class="slide" src="img2.jpg" alt="RCB Image 2"  style="display:none;">
+        <img class="slide" src="img3.jpg" alt="RCB Image 3"  style="display:none;">
+        <img class="slide" src="img4.jpg" alt="RCB Image 4"  style="display:none;">
+        <img class="slide" src="rcb1.jpeg" alt="RCB Image 4" style="display:none;">
+        <img class="slide" src="rcb2.jpeg" alt="RCB Image 4" style="display:none;">
+        <img class="slide" src="rcb3.jpeg" alt="RCB Image 4" style="display:none;">
+        <img class="slide" src="rcb4.jpeg" alt="RCB Image 4" style="display:none;">
+    </div>
+
+    <!-- Dots for Navigation -->
+    <div class="dots">
+        <span class="dot" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+        <span class="dot" onclick="currentSlide(6)"></span>
+        <span class="dot" onclick="currentSlide(7)"></span>
+    </div>
+
+    <div class="champion-banner">
+  🏆 <strong>RCB – IPL 2025 Champions!</strong> 🏆<br>
+  <span>History created. Legacy cemented. Ee Sala Cup Namde!</span>
+</div>
+
+    <!-- RCB Team Info -->
+    <div class="team-info">
+    <h2>About RCB</h2>
+    <p>Royal Challengers Bengaluru (RCB) is one of the most iconic franchises in the Indian Premier League (IPL), renowned for its passionate fan base — the "RCB Army" — and star-studded lineups. In 2025, RCB finally ended their long wait and lifted their maiden IPL title, creating history and sparking celebrations across the cricketing world.</p>
+
+    <p>Known for their aggressive style and fearless cricket, RCB has evolved into a balanced team in recent seasons — blending youth, international firepower, and experienced Indian stars. The team’s red and gold colors now symbolize not just passion but championship pride.</p>
+
+    <h3>Key Players – IPL 2025</h3>
+    <ul>
+        <li><strong>Rajat Patidar (Captain)</strong> – Led RCB to their first IPL trophy with consistent batting and calm leadership under pressure.</li>
+        <li><strong>Virat Kohli</strong> – The heartbeat of RCB, continued to be the team's top run-scorer and a leader with unmatched intensity.</li>
+        <li><strong>Phil Salt</strong> – Provided explosive starts at the top and contributed significantly in crunch games with the bat and gloves.</li>
+        <li><strong>Mohammed Siraj</strong> – Remained RCB’s pace spearhead, delivering breakthroughs in key moments and anchoring the bowling attack.</li>
+        <li><strong>Glenn Maxwell</strong> – Returned to form with powerful batting and handy off-spin, proving vital in the middle overs.</li>
+        <li><strong>Krunal Pandya</strong> – Added all-round balance with economical left-arm spin and late-order hitting.</li>
+        <li><strong>Josh Hazlewood</strong> – Delivered match-winning spells and used his experience in the death overs with great impact.</li>
+    </ul>
+
+    <h3>Home Ground</h3>
+    <p>RCB plays at the electrifying <strong>M. Chinnaswamy Stadium</strong> in Bengaluru. With short boundaries and high-scoring encounters, it is one of the most feared home venues in the league.</p>
+
+    <h3>Why Fans Love RCB?</h3>
+    <p>RCB has always had one of the most loyal fan bases in IPL. With players like Kohli, Patidar, Salt, and Siraj, their 2025 triumph was a tribute to years of belief. The team now stands not just as entertainers, but as champions who conquered the odds and fulfilled a dream 17 years in the making.</p>
+    
+    <h3>History</h3>
+    <h4><strong>2008–2010: The Early Days</strong></h4>
+    <p>RCB was one of the original eight franchises when the IPL launched in 2008. Rahul Dravid served as the icon player. Although the early seasons saw inconsistent performances, the team showed glimpses of its potential.</p>
+
+    <h4><strong>2011–2016: Star Power and Final Appearances</strong></h4>
+    <p>RCB built a star-studded team with Virat Kohli, Chris Gayle, and AB de Villiers forming one of the most explosive batting trios in T20 history. They reached the IPL finals in 2011 and 2016 but narrowly missed the trophy.</p>
+
+    <h4><strong>2017–2022: Struggles and Rebuilding</strong></h4>
+    <p>Despite individual brilliance, RCB struggled to find consistency and balance. The team made multiple playoff appearances but failed to go all the way. Kohli stepped down as captain in 2021 after a decade of leadership.</p>
+
+    <h4><strong>2023–2024: Foundation for Glory</strong></h4>
+    <p>Under Faf du Plessis and a rejuvenated squad, RCB began stabilizing their team combination. Players like Rajat Patidar, Mohammed Siraj, and Glenn Maxwell grew into key match-winners. The stage was set for something historic.</p>
+
+    <h4><strong>2025: Champions at Last 🏆</strong></h4>
+    <p>In 2025, Royal Challengers Bengaluru finally lifted their first-ever IPL trophy. Under the captaincy of Rajat Patidar, the team defeated Kolkata Knight Riders in a thrilling final. The season saw brilliant performances from Kohli, Salt, Siraj, and Hazlewood. It was a dream fulfilled for fans who had waited 17 long years for this moment.</p>
+    <p>The 2025 title not only broke the trophy drought but also marked a new era for RCB — one of belief, balance, and brilliance.</p>
+     
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <style>
+            @keyframes glowing {
+            0% { text-shadow: 0 0 5px red; }
+            50% { text-shadow: 0 0 15px gold; }
+            100% { text-shadow: 0 0 5px orange; }
+        }
+        .player-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .player-card {
+            background-color: #111;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 150px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(255, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .player-card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px 5px gold;
+        }
+        
+        .player-card img {
+            width: 100%;
+            border-bottom: 2px solid #D71920;
+        }
+        .player-card p {
+            margin: 10px 0;
+            font-size: 14px;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+       </style>
+        
+</div>
+<h3>RCB 2025 Squad</h3>
+<div class="player-grid">
+
+  <!-- Batters -->
+  <a href="rajat.html" class="player-card">
+    <img src="rajat.jpeg" alt="Rajat Patidar">
+    <p>Rajat Patidar <span>Captain, Batter</span></p>
+  </a>
+  <a href="virat.html" class="player-card">
+    <img src="virat.jpeg" alt="Virat Kohli">
+    <p>Virat Kohli <span>Batter</span></p>
+  </a>
+  <a href="phil.html" class="player-card">
+    <img src="phil.jpeg" alt="Phil Salt">
+    <p>Phil Salt <span>Wk-Batter</span></p>
+  </a>
+  <a href="jitesh.html" class="player-card">
+    <img src="jitesh.jpeg" alt="Jitesh Sharma">
+    <p>Jitesh Sharma <span>Wk-Batter</span></p>
+  </a>
+  <a href="seifert.html" class="player-card">
+    <img src="seifert.jpeg" alt="Tim Seifert">
+    <p>Tim Seifert <span>Wk-Batter</span></p>
+  </a>
+  <a href="jacob.html" class="player-card">
+    <img src="jacob.jpeg" alt="Jacob Bethell">
+    <p>Jacob Bethell <span>Batter</span></p>
+  </a>
+  <a href="devdutt.html" class="player-card">
+    <img src="devdutt.jpeg" alt="Devdutt Padikkal">
+    <p>Devdutt Padikkal <span>Batter</span></p>
+  </a>
+  <a href="aggarwal.html" class="player-card">
+    <img src="aggarwal.jpeg" alt="Mayank Agarwal">
+    <p>Mayank Agarwal <span>Batter</span></p>
+  </a>
+
+  <!-- All-Rounders -->
+  <a href="liam.html" class="player-card">
+    <img src="liam.jpeg" alt="Liam Livingstone">
+    <p>Liam Livingstone <span>All-Rounder</span></p>
+  </a>
+  <a href="krunal.html" class="player-card">
+    <img src="krunal.jpeg" alt="Krunal Pandya">
+    <p>Krunal Pandya <span>All-Rounder</span></p>
+  </a>
+  <a href="tim.html" class="player-card">
+    <img src="tim.jpeg" alt="Tim David">
+    <p>Tim David <span>All-Rounder</span></p>
+  </a>
+  <a href="romario.html" class="player-card">
+    <img src="romario.jpeg" alt="Romario Shepherd">
+    <p>Romario Shepherd <span>All-Rounder</span></p>
+  </a>
+  <a href="swapnil.html" class="player-card">
+    <img src="swapnil.jpeg" alt="Swapnil Singh">
+    <p>Swapnil Singh <span>All-Rounder</span></p>
+  </a>
+  <a href="manoj.html" class="player-card">
+    <img src="manoj.jpeg" alt="Manoj Bhandage">
+    <p>Manoj Bhandage <span>All-Rounder</span></p>
+  </a>
+
+  <!-- Bowlers -->
+  <a href="bhuvi.html" class="player-card">
+    <img src="bhuvi.jpeg" alt="Bhuvneshwar Kumar">
+    <p>Bhuvneshwar Kumar <span>Bowler</span></p>
+  </a>
+  <a href="josh.html" class="player-card">
+    <img src="josh.jpeg" alt="Josh Hazlewood">
+    <p>Josh Hazlewood <span>Bowler</span></p>
+  </a>
+  <a href="yash.html" class="player-card">
+    <img src="yash.jpeg" alt="Yash Dayal">
+    <p>Yash Dayal <span>Bowler</span></p>
+  </a>
+  <a href="rasikh.html" class="player-card">
+    <img src="rasikh.jpeg" alt="Rasikh Salam">
+    <p>Rasikh Salam <span>Bowler</span></p>
+  </a>
+  <a href="suyash.html" class="player-card">
+    <img src="suyash.jpeg" alt="Suyash Sharma">
+    <p>Suyash Sharma <span>Bowler</span></p>
+  </a>
+  <a href="nuwan.html" class="player-card">
+    <img src="nuwan.jpeg" alt="Nuwan Thushara">
+    <p>Nuwan Thushara <span>Bowler</span></p>
+  </a>
+  <a href="abhinandan.html" class="player-card">
+    <img src="abhinandan.jpeg" alt="Abhinandan Singh">
+    <p>Abhinandan Singh <span>Bowler</span></p>
+  </a>
+  <a href="lungi.html" class="player-card">
+    <img src="lungi.jpeg" alt="Lungi Ngidi">
+    <p>Lungi Ngidi <span>Bowler</span></p>
+  </a>
+  <a href="blessing.html" class="player-card">
+    <img src="blessing.jpeg" alt="Blessing Muzarabani">
+    <p>Blessing Muzarabani <span>Bowler</span></p>
+  </a>
+  <a href="mohit.html" class="player-card">
+    <img src="mohit.jpeg" alt="Mohit Rathee">
+    <p>Mohit Rathee <span>Bowler</span></p>
+  </a>
+
+</div>
+
+</div>
+<!-- href="feedback.html" class="button"> PLEASE GIVE YOUR VALUABLE <FEEDBACK!-->
+    <div class="footer">
+        <h3> Follow RCB on Social Media</h3>
+        <a href="https://www.facebook.com/RoyalChallengersBangalore" target="_blank">Facebook</a>
+        <a href="https://twitter.com/RCBTweets" target="_blank">Twitter</a>
+        <a href="https://www.instagram.com/royalchallengersbangalore/" target="_blank">Instagram</a>
+        <a href="https://www.youtube.com/user/RoyalChallengersTV" target="_blank">YouTube</a>
+    </div>
+
+
+    <style>
+        .footer {
+            background-color:#D71920;
+            padding: 20px;
+            margin-top: 20px;
+            text-align:center;
+        }
+        .footer a {
+            color:white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .footer a:hover {
+            color:#ffcc00;
+        }
+    </style>
+    <script>
+  let slideIndex = 0;
+  function showSlides() {
+      let slides = document.getElementsByClassName("slide"); // <-- Fixed class name
+      for (let i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1; }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 3000); // Auto-slide every 3s
+  }
+  showSlides();
+  
+</script>
+</body>
+</html>
